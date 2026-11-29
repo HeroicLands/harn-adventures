@@ -16,7 +16,7 @@ data:
   frame: heavy
   appearance:
     eye_color: green
-    hair_color: "greying_brown"
+    hair_style: bald
     complexion: []
     extra_features: [Obese, a bad right knee]
   packFolder: standingbearinn
@@ -456,7 +456,7 @@ sohl:
 **Frame**: Heavy
 **Weight**: 260 lb
 **Appearance**: Average
-**Hair Colour**: Brown / grey
+**Hair**: Bald
 **Eye Colour**: Green
 **Voice**: Average
 **Obvious Medical Traits**: Obese
