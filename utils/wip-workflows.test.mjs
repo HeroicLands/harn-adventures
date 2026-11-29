@@ -130,6 +130,38 @@ test("a required merge gate runs and fails on WIP instead of satisfying branch p
     }
 });
 
+function expensive(job) {
+    const steps = job.steps ?? [];
+    const hooks =
+        steps.length === 2 &&
+        steps[0].uses?.split("@")[0] === "actions/checkout" &&
+        steps[1].uses?.split("@")[0] === "HeroicLands/.github/actions/githooks";
+    return (
+        /\/workflows\/e2e-full\.yml@/.test(job.uses ?? "") ||
+        (["build", "ubuntu-vm"].includes(job["runs-on"]) && !hooks)
+    );
+}
+
+function assertExpensiveGate(job) {
+    assert.ok(job);
+    assert.equal(enabled(job, "Ready work"), true, job.name);
+    for (const event of ["push", "schedule", "workflow_dispatch"])
+        assert.equal(enabled(job, undefined, event), true, `${job.name}: ${event}`);
+    if (!enabled(job, "WIP: work")) return;
+    assert.equal(job.steps?.[0]?.name, "Require a ready pull request");
+    const outcomes = Object.fromEntries(
+        job.steps.filter((step) => step.id).map((step) => [step.id, { outcome: "success" }]),
+    );
+    for (const step of job.steps.slice(1)) {
+        assert.match(step.if ?? "", /startsWith.*WIP:/, step.name ?? step.uses);
+        assert.equal(
+            condition(step.if, { title: "WIP: work", steps: outcomes }),
+            false,
+            step.name ?? step.uses,
+        );
+    }
+}
+
 test("every expensive job or step skips WIP while ready and non-PR work remains applicable", () => {
     const heavy = [
         ...spec.gated.map((id) => jobs[id]),
@@ -139,32 +171,25 @@ test("every expensive job or step skips WIP while ready and non-PR work remains 
     for (const current of Object.values(workflows)) {
         if (!Object.hasOwn(current.on ?? {}, "pull_request")) continue;
         for (const job of Object.values(current.jobs ?? {}))
-            if (
-                ["build", "ubuntu-vm"].includes(job["runs-on"]) ||
-                /\/workflows\/e2e-full\.yml@/.test(job.uses ?? "")
-            )
-                if (!heavy.includes(job)) heavy.push(job);
+            if (expensive(job) && !heavy.includes(job)) heavy.push(job);
     }
-    for (const job of heavy) {
-        assert.ok(job);
-        assert.equal(enabled(job, "Ready work"), true, job.name);
-        for (const event of ["push", "schedule", "workflow_dispatch"])
-            assert.equal(enabled(job, undefined, event), true, `${job.name}: ${event}`);
-        if (!enabled(job, "WIP: work")) continue;
-        assert.equal(job.steps[0].name, "Require a ready pull request");
-        const outcomes = Object.fromEntries(
-            job.steps.filter((step) => step.id).map((step) => [step.id, { outcome: "success" }]),
-        );
-        for (const step of job.steps.slice(1)) {
-            assert.match(step.if ?? "", /startsWith.*WIP:/, step.name ?? step.uses);
-            assert.equal(
-                condition(step.if, { title: "WIP: work", steps: outcomes }),
-                false,
-                step.name ?? step.uses,
-            );
-        }
-    }
+    for (const job of heavy) assertExpensiveGate(job);
 });
+test("canonical hooks remain light and other ubuntu-vm work needs a gate", () => {
+    const hooks = jobs.githooks;
+    assert.equal(expensive(hooks), false);
+    assert.equal(enabled(hooks, "WIP: work"), true);
+    assert.ok(hooks.steps.every((step) => condition(step.if, { title: "WIP: work" })));
+    const other = { "runs-on": "ubuntu-vm", steps: [{ uses: "actions/checkout@v4" }] };
+    assert.equal(expensive(other), true);
+    assert.throws(() => assertExpensiveGate(other));
+    assert.equal(expensive({ ...hooks, steps: [...hooks.steps, { run: "npm test" }] }), true);
+    assert.equal(
+        expensive({ uses: "HeroicLands/.github/.gitea/workflows/e2e-full.yml@main" }),
+        true,
+    );
+});
+
 test("light checks, attribution and changeset review remain independent on WIP", () => {
     const light = Object.values(workflows)
         .flatMap((w) => Object.values(w.jobs ?? {}))
