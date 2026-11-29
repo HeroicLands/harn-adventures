@@ -27,8 +27,10 @@ request.
    this; anything else gets an issue first, so you have its number for the branch.
 2. **Branch off current `main`**, named `<type>/<issue_#>_<short-kebab-summary>`—e.g.
    `feat/12_new-adventure`, `bug/19_broken-map-link`. Issue-free housekeeping is
-   `chore/<slug>`. `npm ci` installs the git hooks, which decline a commit made
-   on `main`.
+   `chore/<slug>`. `npm ci` runs `git config core.hooksPath .githooks`, which
+   activates the committed POSIX-shell hooks in every worktree: they decline a
+   commit made on `main` and a commit message crediting an AI assistant. Without
+   npm, run that command once per clone.
 3. **Make the change**, keeping it small and focused—one feature, one fix, or one
    documentation improvement per pull request.
 4. **Verify it.** `npm run lint` must pass, and `npm run build` must compile every
