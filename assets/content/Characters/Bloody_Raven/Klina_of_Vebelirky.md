@@ -16,7 +16,7 @@ data:
   frame: light
   appearance:
     eye_color: hazel
-    hair_color: grey
+    hair_color: gray
     complexion: []
     extra_features: [Beard, moustache]
   packFolder: bloodyraven

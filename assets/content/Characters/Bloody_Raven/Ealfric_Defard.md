@@ -15,7 +15,7 @@ data:
   weight: "157 lbs"
   frame: medium
   appearance:
-    eye_color: grey
+    eye_color: gray
     hair_color: brown
     complexion: []
     extra_features: [scar on right forearm, Moustache]
