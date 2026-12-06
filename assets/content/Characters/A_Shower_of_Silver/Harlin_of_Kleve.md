@@ -5,6 +5,8 @@ type: being
 subType: npc
 tags: [draft]
 data:
+  icon: image-harlinofklevehead
+  tokenIcon: image-harlinofklevetok
   id: v0Z90exD5DaGN7eh
   templatePriority: null
   archetypes: [artisan, warrior]

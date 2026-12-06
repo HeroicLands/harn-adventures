@@ -1,7 +1,7 @@
 {
   "name": "115-1 Mercenary MF - Otto (Copy)",
   "type": "character",
-  "img": "modules/harn-adventures/assets/hm-adv-br/images/token/FFF_115-1_Mercenary_MF.png",
+  "img": "modules/harn-adventures/images/fff1151tok.png",
   "items": [
     {
       "img": "systems/hm3/images/icons/svg/acrobatics.svg",
@@ -4057,7 +4057,7 @@
     }
   },
   "system": {
-    "bioImage": "modules/harn-adventures/assets/hm-adv-br/images/FFF_115-1_Mercenary_MF.jpg",
+    "bioImage": "modules/harn-adventures/images/fff1151.jpg",
     "species": "Human",
     "fatigue": 0,
     "sunsign": "Aralius",
@@ -4169,7 +4169,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/assets/hm-adv-br/images/token/FFF_115-1_Mercenary_MF.png",
+      "src": "modules/harn-adventures/images/fff1151tok.png",
       "scaleX": 1,
       "scaleY": 1,
       "tint": "#ffffff",

@@ -5,6 +5,8 @@ type: being
 subType: npc
 tags: [draft]
 data:
+  icon: image-fff4091tok
+  tokenIcon: image-fff4091tok
   id: WnkWkJxhrXzhgtGk
   templatePriority: null
   archetypes: [woodsman]

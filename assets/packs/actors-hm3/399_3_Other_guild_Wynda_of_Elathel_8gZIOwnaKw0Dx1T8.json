@@ -2,7 +2,7 @@
   "_id": "8gZIOwnaKw0Dx1T8",
   "name": "399-3 Other guild - Wynda of Elathel",
   "type": "character",
-  "img": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_399-3_Other_guild-headshot.webp",
+  "img": "modules/harn-adventures/images/fff3993head.webp",
   "items": [
     {
       "type": "skill",
@@ -2865,7 +2865,7 @@
     "core": {}
   },
   "system": {
-    "bioImage": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_399-3_Other_guild.webp",
+    "bioImage": "modules/harn-adventures/images/fff3993.webp",
     "species": "Human",
     "fatigue": 0,
     "sunsign": "Ahnu",
@@ -2974,7 +2974,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_399-3_Other_guild-token.webp",
+      "src": "modules/harn-adventures/images/fff3993tok.webp",
       "scaleX": 1,
       "scaleY": 1,
       "tint": "#ffffff",

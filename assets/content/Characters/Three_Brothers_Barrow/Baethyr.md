@@ -5,6 +5,8 @@ type: being
 subType: creature
 tags: [draft]
 data:
+  icon: image-baethyrhead
+  tokenIcon: image-baethyrtok
   id: LgSUIAx1RNcDJE9Y
   templatePriority: null
   archetypes: []

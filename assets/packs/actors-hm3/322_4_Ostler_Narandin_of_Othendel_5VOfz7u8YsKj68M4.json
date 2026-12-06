@@ -2,7 +2,7 @@
   "_id": "5VOfz7u8YsKj68M4",
   "name": "322-4 Ostler - Narandin of Othendel",
   "type": "character",
-  "img": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_322-4_Ostler-headshot.webp",
+  "img": "modules/harn-adventures/images/fff3224head.webp",
   "items": [
     {
       "img": "systems/hm3/assets/images/icons/svg/climbing.svg",
@@ -2736,7 +2736,7 @@
     "core": {}
   },
   "system": {
-    "bioImage": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_322-4_Ostler.webp",
+    "bioImage": "modules/harn-adventures/images/fff3224.webp",
     "species": "Human",
     "fatigue": 0,
     "sunsign": "Ulandus",
@@ -2845,7 +2845,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_322-4_Ostler-token.webp",
+      "src": "modules/harn-adventures/images/fff3224tok.webp",
       "scaleX": 1,
       "scaleY": 1,
       "tint": "#ffffff",

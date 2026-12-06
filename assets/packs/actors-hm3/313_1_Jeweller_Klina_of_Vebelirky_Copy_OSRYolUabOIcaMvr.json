@@ -1,7 +1,7 @@
 {
   "name": "313-1 Jeweller - Klina of Vebelirky (Copy)",
   "type": "character",
-  "img": "modules/harn-adventures/assets/hm-adv-br/images/token/FFF_313-1_Jeweller.png",
+  "img": "modules/harn-adventures/images/fff3131tok.png",
   "items": [
     {
       "name": "Climbing",
@@ -2819,7 +2819,7 @@
     }
   },
   "system": {
-    "bioImage": "modules/harn-adventures/assets/hm-adv-br/images/FFF_313-1_Jeweller.jpg",
+    "bioImage": "modules/harn-adventures/images/fff3131.jpg",
     "species": "Human",
     "fatigue": 0,
     "sunsign": "Angberelius",
@@ -2928,7 +2928,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/assets/hm-adv-br/images/token/FFF_313-1_Jeweller.png",
+      "src": "modules/harn-adventures/images/fff3131tok.png",
       "scaleX": 1,
       "scaleY": 1,
       "tint": "#ffffff",

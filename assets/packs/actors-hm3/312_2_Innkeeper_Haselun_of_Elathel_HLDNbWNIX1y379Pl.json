@@ -2,7 +2,7 @@
   "_id": "HLDNbWNIX1y379Pl",
   "name": "312-2 Innkeeper - Haselun of Elathel",
   "type": "character",
-  "img": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_312-2_Innkeeper-headshot.webp",
+  "img": "modules/harn-adventures/images/fff3122head.webp",
   "items": [
     {
       "img": "systems/hm3/assets/images/icons/svg/climbing.svg",
@@ -2870,7 +2870,7 @@
     "core": {}
   },
   "system": {
-    "bioImage": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_312-2_Innkeeper.webp",
+    "bioImage": "modules/harn-adventures/images/fff3122.webp",
     "species": "Human",
     "fatigue": 0,
     "sunsign": "Tarael",
@@ -2979,7 +2979,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_312-2_Innkeeper-token.webp",
+      "src": "modules/harn-adventures/images/fff3122tok.webp",
       "scaleX": 1,
       "scaleY": 1,
       "tint": "#ffffff",

@@ -5,6 +5,8 @@ type: being
 subType: npc
 tags: [draft]
 data:
+  icon: image-kalasofdelsinhead
+  tokenIcon: image-kalasofdelsintok
   id: MLzzfHa8A3VBqyQ2
   templatePriority: null
   archetypes: [warrior]

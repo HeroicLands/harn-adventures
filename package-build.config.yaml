@@ -103,6 +103,9 @@ site:
               text: The fan site the works adapted here were published on.
 
 packageBuild:
+    shippingLicenses:
+        - Harn Fanon
+
     assets:
         - { from: assets/hm-adv-br, to: assets/hm-adv-br }
         - { from: assets/hm-adv-sos, to: assets/hm-adv-sos }

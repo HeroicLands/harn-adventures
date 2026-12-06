@@ -2,7 +2,7 @@
   "_id": "gASqz9WQDfmV3ttY",
   "name": "312-4 Innkeeper - Esyra of Ghel",
   "type": "character",
-  "img": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_312-4_Innkeeper-headshot.webp",
+  "img": "modules/harn-adventures/images/fff3124head.webp",
   "items": [
     {
       "type": "skill",
@@ -2698,7 +2698,7 @@
     "core": {}
   },
   "system": {
-    "bioImage": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_312-4_Innkeeper.webp",
+    "bioImage": "modules/harn-adventures/images/fff3124.webp",
     "species": "Human",
     "fatigue": 0,
     "sunsign": "Nadai",
@@ -2807,7 +2807,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_312-4_Innkeeper-token.webp",
+      "src": "modules/harn-adventures/images/fff3124tok.webp",
       "scaleX": 1,
       "scaleY": 1,
       "tint": "#ffffff",

@@ -2,7 +2,7 @@
   "_id": "MzUC2NfThZZYveXB",
   "name": "506-5 Feudal Knight MH - Sir Kaltric Darsyme",
   "type": "character",
-  "img": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_506-5_Feudal_Knight_MH-headshot.webp",
+  "img": "modules/harn-adventures/images/fff5065head.webp",
   "items": [
     {
       "type": "skill",
@@ -3625,7 +3625,7 @@
     "core": {}
   },
   "system": {
-    "bioImage": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_506-5_Feudal_Knight_MH.webp",
+    "bioImage": "modules/harn-adventures/images/fff5065.webp",
     "species": "Human",
     "fatigue": 0,
     "sunsign": "Ulandus",
@@ -3734,7 +3734,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_506-5_Feudal_Knight_MH-token.webp",
+      "src": "modules/harn-adventures/images/fff5065tok.webp",
       "scaleX": 1,
       "scaleY": 1,
       "tint": "#ffffff",

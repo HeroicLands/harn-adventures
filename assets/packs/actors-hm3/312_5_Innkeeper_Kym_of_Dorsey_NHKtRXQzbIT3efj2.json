@@ -2,7 +2,7 @@
   "_id": "NHKtRXQzbIT3efj2",
   "name": "312-5 Innkeeper - Kym of Dorsey",
   "type": "character",
-  "img": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_312-5_Innkeeper-headshot.webp",
+  "img": "modules/harn-adventures/images/fff3125head.webp",
   "items": [
     {
       "name": "Climbing",
@@ -2887,7 +2887,7 @@
     "core": {}
   },
   "system": {
-    "bioImage": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_312-5_Innkeeper.webp",
+    "bioImage": "modules/harn-adventures/images/fff3125.webp",
     "species": "Human",
     "fatigue": 0,
     "sunsign": "Aralius",
@@ -2996,7 +2996,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_312-5_Innkeeper-token.webp",
+      "src": "modules/harn-adventures/images/fff3125tok.webp",
       "scaleX": 1,
       "scaleY": 1,
       "tint": "#ffffff",

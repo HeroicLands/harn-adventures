@@ -2,7 +2,7 @@
   "_id": "v0Z90exD5DaGN7eh",
   "name": "Harlin of Kleve",
   "type": "character",
-  "img": "modules/harn-adventures/assets/hm-adv-sos/images/harlin-of-kleve-headshot.webp",
+  "img": "modules/harn-adventures/images/harlinofklevehead.webp",
   "items": [
     {
       "_id": "47vU74DY9WbgeVin",
@@ -2962,7 +2962,7 @@
     "core": {}
   },
   "system": {
-    "bioImage": "modules/harn-adventures/assets/hm-adv-sos/images/harlin-of-kleve.webp",
+    "bioImage": "modules/harn-adventures/images/harlinofkleve.webp",
     "species": "",
     "fatigue": 0,
     "sunsign": "Ulandus",
@@ -3068,7 +3068,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/assets/hm-adv-sos/images/harlin-of-kleve-token.webp",
+      "src": "modules/harn-adventures/images/harlinofklevetok.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

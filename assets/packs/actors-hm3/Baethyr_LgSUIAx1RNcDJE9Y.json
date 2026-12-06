@@ -2,7 +2,7 @@
   "_id": "LgSUIAx1RNcDJE9Y",
   "name": "Baethyr",
   "type": "creature",
-  "img": "modules/harn-adventures/assets/hm-loc-tbb/images/baethyr-headshot.webp",
+  "img": "modules/harn-adventures/images/baethyrhead.webp",
   "items": [
     {
       "_id": "J84HcvOcBrl0g5qR",
@@ -195,7 +195,7 @@
     "core": {}
   },
   "system": {
-    "bioImage": "modules/harn-adventures/assets/hm-loc-tbb/images/baethyr.webp",
+    "bioImage": "modules/harn-adventures/images/baethyr.webp",
     "species": "",
     "fatigue": 0,
     "sunsign": "",
@@ -300,7 +300,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/assets/hm-loc-tbb/images/baethyr-token.webp",
+      "src": "modules/harn-adventures/images/baethyrtok.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

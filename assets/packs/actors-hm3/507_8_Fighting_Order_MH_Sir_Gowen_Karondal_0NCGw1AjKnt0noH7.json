@@ -2,7 +2,7 @@
   "_id": "0NCGw1AjKnt0noH7",
   "name": "507-8 Fighting Order MH - Sir Gowen Karondal",
   "type": "character",
-  "img": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_507-8_Fighting_Order_MH-headshot.webp",
+  "img": "modules/harn-adventures/images/fff5078head.webp",
   "items": [
     {
       "img": "systems/hm3/assets/images/icons/svg/climbing.svg",
@@ -3217,7 +3217,7 @@
     "core": {}
   },
   "system": {
-    "bioImage": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_507-8_Fighting_Order_MH.webp",
+    "bioImage": "modules/harn-adventures/images/fff5078.webp",
     "species": "Human",
     "fatigue": 0,
     "sunsign": "Ulandus",
@@ -3326,7 +3326,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_507-8_Fighting_Order_MH-token.webp",
+      "src": "modules/harn-adventures/images/fff5078tok.webp",
       "scaleX": 1,
       "scaleY": 1,
       "tint": "#ffffff",

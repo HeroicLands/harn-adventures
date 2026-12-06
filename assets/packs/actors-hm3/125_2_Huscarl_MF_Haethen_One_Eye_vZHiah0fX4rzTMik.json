@@ -2,7 +2,7 @@
   "_id": "vZHiah0fX4rzTMik",
   "name": "125-2 Huscarl MF - Haethen \"One-Eye\"",
   "type": "character",
-  "img": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_125-2_Huscarl_MF-headshot.webp",
+  "img": "modules/harn-adventures/images/fff1252head.webp",
   "items": [
     {
       "type": "skill",
@@ -3698,7 +3698,7 @@
     "core": {}
   },
   "system": {
-    "bioImage": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_125-2_Huscarl_MF.webp",
+    "bioImage": "modules/harn-adventures/images/fff1252.webp",
     "species": "Human",
     "fatigue": 0,
     "sunsign": "Masara",
@@ -3810,7 +3810,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_125-2_Huscarl_MF-token.webp",
+      "src": "modules/harn-adventures/images/fff1252tok.webp",
       "scaleX": 1,
       "scaleY": 1,
       "tint": "#ffffff",

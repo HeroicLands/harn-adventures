@@ -2,7 +2,7 @@
   "_id": "lvRvYtkBE1yoCvsJ",
   "name": "Larith's Bear",
   "type": "creature",
-  "img": "modules/harn-adventures/assets/hm-adv-sos/images/black-bear-headshot.webp",
+  "img": "modules/harn-adventures/images/blackbearhead.webp",
   "items": [
     {
       "_id": "PGef3hNQAEAAPfC7",
@@ -926,7 +926,7 @@
     "core": {}
   },
   "system": {
-    "bioImage": "modules/harn-adventures/assets/hm-adv-sos/images/black-bear.webp",
+    "bioImage": "modules/harn-adventures/images/blackbear.webp",
     "species": "",
     "fatigue": 0,
     "sunsign": "",
@@ -1043,7 +1043,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/assets/hm-adv-sos/images/black-bear-token.webp",
+      "src": "modules/harn-adventures/images/blackbeartok.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

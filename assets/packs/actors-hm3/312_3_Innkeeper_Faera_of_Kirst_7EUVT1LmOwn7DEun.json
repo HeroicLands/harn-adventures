@@ -2,7 +2,7 @@
   "_id": "7EUVT1LmOwn7DEun",
   "name": "312-3 Innkeeper - Faera of Kirst",
   "type": "character",
-  "img": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_312-3_Innkeeper-headshot.webp",
+  "img": "modules/harn-adventures/images/fff3123head.webp",
   "items": [
     {
       "type": "skill",
@@ -2487,7 +2487,7 @@
     "core": {}
   },
   "system": {
-    "bioImage": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_312-3_Innkeeper.webp",
+    "bioImage": "modules/harn-adventures/images/fff3123.webp",
     "species": "Human",
     "fatigue": 0,
     "sunsign": "Ulandus",
@@ -2596,7 +2596,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_312-3_Innkeeper-token.webp",
+      "src": "modules/harn-adventures/images/fff3123tok.webp",
       "scaleX": 1,
       "scaleY": 1,
       "tint": "#ffffff",

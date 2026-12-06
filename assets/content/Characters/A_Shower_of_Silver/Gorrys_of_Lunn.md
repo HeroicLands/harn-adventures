@@ -5,6 +5,8 @@ type: being
 subType: npc
 tags: [draft]
 data:
+  icon: image-gorrysoflunnhead
+  tokenIcon: image-gorrysoflunntok
   id: fZRVLT8T5B5iMxgN
   templatePriority: null
   archetypes: [woodsman]

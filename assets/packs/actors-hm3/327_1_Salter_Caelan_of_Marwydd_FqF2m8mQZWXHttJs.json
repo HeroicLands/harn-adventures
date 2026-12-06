@@ -2,7 +2,7 @@
   "_id": "FqF2m8mQZWXHttJs",
   "name": "327-1 Salter - Caelan of Marwydd",
   "type": "character",
-  "img": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_327-1_Salter-headshot.webp",
+  "img": "modules/harn-adventures/images/fff3271head.webp",
   "items": [
     {
       "img": "systems/hm3/assets/images/icons/svg/acrobatics.svg",
@@ -2966,7 +2966,7 @@
     "core": {}
   },
   "system": {
-    "bioImage": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_327-1_Salter.webp",
+    "bioImage": "modules/harn-adventures/images/fff3271.webp",
     "species": "Human",
     "fatigue": 0,
     "sunsign": "Aralius",
@@ -3075,7 +3075,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_327-1_Salter-token.webp",
+      "src": "modules/harn-adventures/images/fff3271tok.webp",
       "scaleX": 1,
       "scaleY": 1,
       "tint": "#ffffff",

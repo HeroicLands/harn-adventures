@@ -2,7 +2,7 @@
   "_id": "0mBhVvGVmbtahtrI",
   "name": "312-6 Innkeeper - Hugo of Bardenas",
   "type": "character",
-  "img": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_312-6_Innkeeper-headshot.webp",
+  "img": "modules/harn-adventures/images/fff3126head.webp",
   "items": [
     {
       "type": "skill",
@@ -3025,7 +3025,7 @@
     "core": {}
   },
   "system": {
-    "bioImage": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_312-6_Innkeeper.webp",
+    "bioImage": "modules/harn-adventures/images/fff3126.webp",
     "species": "Human",
     "fatigue": 0,
     "sunsign": "Skorus",
@@ -3134,7 +3134,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/assets/hm-loc-sbi/images/FFF_312-6_Innkeeper-token.webp",
+      "src": "modules/harn-adventures/images/fff3126tok.webp",
       "scaleX": 1,
       "scaleY": 1,
       "tint": "#ffffff",

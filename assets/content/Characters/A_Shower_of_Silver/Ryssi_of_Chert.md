@@ -5,6 +5,8 @@ type: being
 subType: npc
 tags: [draft]
 data:
+  icon: image-ryssiofcherthead
+  tokenIcon: image-ryssiofcherttok
   id: 83bDi0eAHIBBA8zI
   templatePriority: null
   archetypes: [cleric, healer]

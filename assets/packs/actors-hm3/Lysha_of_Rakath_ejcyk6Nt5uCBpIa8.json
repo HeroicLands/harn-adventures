@@ -2,7 +2,7 @@
   "_id": "ejcyk6Nt5uCBpIa8",
   "name": "Lysha of Rakath",
   "type": "character",
-  "img": "modules/harn-adventures/assets/hm-adv-sos/images/lysha-of-rakath-headshot.webp",
+  "img": "modules/harn-adventures/images/lyshaofrakathhead.webp",
   "items": [
     {
       "_id": "47vU74DY9WbgeVin",
@@ -3554,7 +3554,7 @@
     "core": {}
   },
   "system": {
-    "bioImage": "modules/harn-adventures/assets/hm-adv-sos/images/lysha-of-rakath.webp",
+    "bioImage": "modules/harn-adventures/images/lyshaofrakath.webp",
     "species": "Human",
     "fatigue": 0,
     "sunsign": "Nadai",
@@ -3660,7 +3660,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/assets/hm-adv-sos/images/lysha-of-rakath-token.webp",
+      "src": "modules/harn-adventures/images/lyshaofrakathtok.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

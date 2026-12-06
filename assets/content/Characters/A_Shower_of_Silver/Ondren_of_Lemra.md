@@ -5,6 +5,8 @@ type: being
 subType: npc
 tags: [draft]
 data:
+  icon: image-ondrenoflemrahead
+  tokenIcon: image-ondrenoflemratok
   id: 5Sox26oiHZcYYdE0
   templatePriority: null
   archetypes: [warrior]

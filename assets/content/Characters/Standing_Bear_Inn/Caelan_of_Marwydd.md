@@ -5,6 +5,8 @@ type: being
 subType: npc
 tags: [draft]
 data:
+  icon: image-fff3271head
+  tokenIcon: image-fff3271tok
   id: FqF2m8mQZWXHttJs
   templatePriority: null
   archetypes: [artisan]

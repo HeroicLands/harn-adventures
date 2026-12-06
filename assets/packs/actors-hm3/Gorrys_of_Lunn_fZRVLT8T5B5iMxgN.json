@@ -2,7 +2,7 @@
   "_id": "fZRVLT8T5B5iMxgN",
   "name": "Gorrys of Lunn",
   "type": "character",
-  "img": "modules/harn-adventures/assets/hm-adv-sos/images/gorrys-of-lunn-headshot.webp",
+  "img": "modules/harn-adventures/images/gorrysoflunnhead.webp",
   "items": [
     {
       "_id": "47vU74DY9WbgeVin",
@@ -3240,7 +3240,7 @@
     "core": {}
   },
   "system": {
-    "bioImage": "modules/harn-adventures/assets/hm-adv-sos/images/gorrys-of-lunn.webp",
+    "bioImage": "modules/harn-adventures/images/gorrysoflunn.webp",
     "species": "Human",
     "fatigue": 0,
     "sunsign": "Ulandus",
@@ -3346,7 +3346,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/assets/hm-adv-sos/images/gorrys-of-lunn-token.webp",
+      "src": "modules/harn-adventures/images/gorrysoflunntok.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

@@ -5,6 +5,8 @@ type: being
 subType: npc
 tags: [draft]
 data:
+  icon: image-lyshaofrakathhead
+  tokenIcon: image-lyshaofrakathtok
   id: ejcyk6Nt5uCBpIa8
   templatePriority: null
   archetypes: [skirmisher]
