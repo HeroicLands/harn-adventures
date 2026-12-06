@@ -1,5 +1,11 @@
 # harn-adventures
 
+## 0.1.3
+
+**Actors**
+
+- Song of Heroic Lands characters show the same portrait and token as their HârnMaster 3 counterparts instead of the default art.
+
 ## 0.1.2
 
 **Adventures**
